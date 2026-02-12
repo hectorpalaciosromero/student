@@ -1,10 +1,3 @@
-Aquí tienes la arquitectura lista para desplegar. Convertí tu borrador en un documento de **Alto Impacto**.
-
-He añadido "Badges" (escudos) para que visualmente se vea como un proyecto de grandes ligas en cuanto lo pegues en StackEdit. Copia, pega y observa la magia.
-
----
-
-```markdown
 # 🧠 Sistema de Bienestar Emocional Estudiantil con IA
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge&logo=python&logoColor=white)
